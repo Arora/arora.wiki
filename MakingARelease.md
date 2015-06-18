@@ -20,12 +20,6 @@
  git tag -a 0.12.0 -m "Version 0.12.0"
 ```
 
-# tarball #
-
-  * Make a tarball
-  * git archive --format=tar --prefix=arora-0.12.0/ 0.11.0 | gzip > arora-0.12.0.tar.gz
-  * upload to arora-browser.org
-
 # binary packages #
   * Build a windows package and upload, see [BuildingOnWindows](BuildingOnWindows)
   * Build a OS X package and upload, see [BuildingOnMacOS](BuildingOnMacOS)
